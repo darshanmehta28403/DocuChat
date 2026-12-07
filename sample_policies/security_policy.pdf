@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1184 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+(INFORMATION SECURITY POLICY) Tj
+T*
+() Tj
+T*
+(Fictional Company Employee Policy - Sample for DocuChat) Tj
+T*
+(Effective date: January 1, 2026) Tj
+T*
+() Tj
+T*
+(Account safety) Tj
+T*
+(Use a unique password for company accounts and enable multi-factor authentication) Tj
+T*
+(wherever it is offered. Never share your password or approve an authentication request) Tj
+T*
+(you did not initiate. Lock your screen whenever you leave your device unattended.) Tj
+T*
+() Tj
+T*
+(Reporting incidents) Tj
+T*
+(Report suspected phishing, lost devices, unauthorized account access, or accidental) Tj
+T*
+(disclosure of company information to security@example.invalid as soon as possible.) Tj
+T*
+(Include what happened, when it happened, and which device or account may be affected. Do) Tj
+T*
+(not delete suspicious messages before the security team reviews them.) Tj
+T*
+() Tj
+T*
+(Handling company data) Tj
+T*
+(Store company files only in company-approved services. Do not copy confidential company) Tj
+T*
+(information to personal email, public file-sharing sites, or unapproved AI tools. Share) Tj
+T*
+(confidential files only with people who need them for their work.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1547
+%%EOF
